@@ -25,9 +25,9 @@ RUN set -ex; \
   rm -rf /var/lib/apt/lists/*
 
 # Configure Flink version
-ENV FLINK_TGZ_URL=https://dlcdn.apache.org/flink/flink-2.3.0/flink-2.3.0-bin-scala_2.12.tgz \
-    FLINK_ASC_URL=https://downloads.apache.org/flink/flink-2.3.0/flink-2.3.0-bin-scala_2.12.tgz.asc \
-    GPG_KEY=E11F792053638C56C98ACFADB5B638DCA5F94E4A \
+ENV FLINK_TGZ_URL=https://dlcdn.apache.org/flink/flink-2.3.1/flink-2.3.1-bin-scala_2.12.tgz \
+    FLINK_ASC_URL=https://downloads.apache.org/flink/flink-2.3.1/flink-2.3.1-bin-scala_2.12.tgz.asc \
+    GPG_KEY=DD8E6D700C7B5D22CEF711C557DD44DE3590F304 \
     CHECK_GPG=true
 
 # Prepare environment
