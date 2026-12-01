@@ -43,9 +43,9 @@ RUN set -ex; \
   gosu nobody true
 
 # Configure Flink version
-ENV FLINK_TGZ_URL=https://dlcdn.apache.org/flink/flink-1.20.5/flink-1.20.5-bin-scala_2.12.tgz \
-    FLINK_ASC_URL=https://downloads.apache.org/flink/flink-1.20.5/flink-1.20.5-bin-scala_2.12.tgz.asc \
-    GPG_KEY=2EC0F1E82EA872E30FE4EDEE7C83478D4985D451 \
+ENV FLINK_TGZ_URL=https://dlcdn.apache.org/flink/flink-1.20.6/flink-1.20.6-bin-scala_2.12.tgz \
+    FLINK_ASC_URL=https://downloads.apache.org/flink/flink-1.20.6/flink-1.20.6-bin-scala_2.12.tgz.asc \
+    GPG_KEY=DD8E6D700C7B5D22CEF711C557DD44DE3590F304 \
     CHECK_GPG=true
 
 # Prepare environment
