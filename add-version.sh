@@ -114,6 +114,8 @@ elif [ "$flink_version" = "1.20.4" ]; then
     gpg_key="F7529FAE24811A5C0DF3CA741596BBF0726835D8"
 elif [ "$flink_version" = "1.20.5" ]; then
     gpg_key="2EC0F1E82EA872E30FE4EDEE7C83478D4985D451"
+elif [ "$flink_version" = "1.20.6" ]; then
+    gpg_key="DD8E6D700C7B5D22CEF711C557DD44DE3590F304"
 else
     error "Missing GPG key ID for this release"
 fi
