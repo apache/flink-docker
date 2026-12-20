@@ -27,7 +27,7 @@ RUN set -ex; \
 # Configure Flink version
 ENV FLINK_TGZ_URL=https://dlcdn.apache.org/flink/flink-2.4.0/flink-2.4.0-bin-scala_2.12.tgz \
     FLINK_ASC_URL=https://downloads.apache.org/flink/flink-2.4.0/flink-2.4.0-bin-scala_2.12.tgz.asc \
-    GPG_KEY=DD8E6D700C7B5D22CEF711C557DD44DE3590F304 \
+    GPG_KEY=E11F792053638C56C98ACFADB5B638DCA5F94E4A \
     CHECK_GPG=true
 
 # Prepare environment
