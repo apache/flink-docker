@@ -47,6 +47,12 @@ jobs:
             branch: dev-2.3
           - flink_version: 1.20-SNAPSHOT
             branch: dev-1.20
+        exclude:
+          # Flink 2.0 and later need Java 11 or newer
+          - flink_version: 2.4-SNAPSHOT
+            java_version: 8
+          - flink_version: 2.3-SNAPSHOT
+            java_version: 8
     steps:
       - uses: actions/checkout@v7
         with:
