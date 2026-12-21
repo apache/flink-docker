@@ -37,7 +37,7 @@ jobs:
       max-parallel: 1
       matrix:
         java_version: [8, 11, 17, 21]
-        flink_version: [ 2.5-SNAPSHOT, 2.4-SNAPSHOT, 2.3-SNAPSHOT, 2.2-SNAPSHOT, 1.20-SNAPSHOT ]
+        flink_version: [ 2.5-SNAPSHOT, 2.4-SNAPSHOT, 2.3-SNAPSHOT, 1.20-SNAPSHOT ]
         include:
           - flink_version: 2.5-SNAPSHOT
             branch: dev-master
@@ -45,8 +45,6 @@ jobs:
             branch: dev-2.4
           - flink_version: 2.3-SNAPSHOT
             branch: dev-2.3
-          - flink_version: 2.2-SNAPSHOT
-            branch: dev-2.2
           - flink_version: 1.20-SNAPSHOT
             branch: dev-1.20
     steps:
