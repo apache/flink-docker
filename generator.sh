@@ -3,7 +3,7 @@
 export SOURCE_VARIANTS=(ubuntu )
 
 export DEFAULT_SCALA="2.12"
-export DEFAULT_JAVA="17"
+export DEFAULT_JAVA="21"
 
 function generateDockerfile {
     # define variables
